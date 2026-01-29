@@ -1,0 +1,840 @@
+body {
+    margin: 0;
+
+
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+*::selection {
+    background-color: #CBFE1C;
+    color: #0B0E13;
+}
+
+h2 {
+    color: #CBFE1C;
+    font-family: "Days One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2,
+p,
+h3 {
+    margin: 0;
+}
+
+.social a {
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.content a {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 10px;
+
+}
+
+.navbar {
+    background-color: #0B0E13;
+}
+
+.navbar .active {
+    color: #CBFE1C !important;
+}
+
+.navright i,
+.navright p {
+    cursor: pointer;
+}
+
+.navbar i:hover {
+    color: #CBFE1C !important;
+}
+
+
+
+.home {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.88),
+            rgba(0, 0, 0, 0.88)),
+        url(../images-20251114T120236Z-1-001/images/hero-bg.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+.home .container {
+    margin-bottom: 100px;
+}
+
+
+.home h3 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 75px;
+    font-family: "Days One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.home button {
+    --bs-btn-hover-bg: #CBFE1C;
+    --bs-btn-hover-color: black;
+    --bs-btn-border-color: #CBFE1C;
+    --bs-btn-color: #CBFE1C;
+    --bs-btn-hover-border-color: #CBFE1C;
+    position: relative;
+    overflow: hidden;
+    padding: 18px 30px;
+
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+
+.home .gaming::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, 0.6),
+            transparent);
+    transform: skewX(-25deg);
+}
+
+.home .gaming:hover::before {
+    animation: left 0.6s linear forwards;
+}
+
+@keyframes left {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 150%;
+    }
+}
+
+
+.home .watch::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, 0.6),
+            transparent);
+    transform: skewX(-25deg);
+}
+
+.home .watch:hover::before {
+    animation: right 0.6s linear forwards;
+}
+
+@keyframes right {
+    0% {
+        right: -100%;
+    }
+
+    100% {
+        right: 150%;
+    }
+}
+
+.home .gaming {
+    background-color: #CBFE1C;
+    color: black;
+}
+
+.home p {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 24px;
+    font-family: "Chakra Petch", sans-serif;
+    font-style: normal;
+    color: #D1D5DC;
+}
+
+.home h3 span {
+    color: #CBFE1C;
+}
+
+.home .hero {
+    height: 400px;
+    background-image: url(../images-20251114T120236Z-1-001/images/hero-img.png);
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+.home .homee {
+    margin-top: 100px;
+}
+
+.hero {
+    border-color: #CBFE1C !important;
+
+
+}
+
+.activee {
+    background-color: #0B0E13;
+    position: absolute;
+    padding: 25px 20px;
+    top: 70%;
+    left: 49%;
+    width: fit-content;
+    border: 2px solid;
+    border-radius: 10px;
+
+}
+
+.activee p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #848C98;
+}
+
+.activee p span {
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+
+}
+
+.activee i {
+    color: #CBFE1C !important;
+}
+
+
+
+
+
+
+/* 
+.marquee {
+  overflow: hidden;
+  position: relative;
+  white-space: nowrap;
+  width: 100%;
+  padding: 30px 0;
+  background: radial-gradient(ellipse 50% 50% at center,#cafe1fcc 0%, transparent 100%);
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 30s linear infinite;
+}
+.marquee-right .marquee-track {
+  animation: scroll-right 30s linear infinite;
+}
+.marquee-item {
+  min-width: 150px;
+  height: 100px;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+---------------da fl CSS */
+
+.game {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    cursor: pointer;
+    width: 400px;
+    height: 400px;
+}
+
+
+/* .la1{
+    background-image: url(../images-20251114T120236Z-1-001/images/latest-games-1.png);
+    transition: all 0.3s ;
+}
+
+.la1:hover{
+    transform: scale(1.05);
+    
+    
+} */
+
+.head {
+    bottom: 120%;
+}
+
+.ka3 {
+    top: 120%;
+    margin-left: 10px;
+}
+
+.la1:hover img {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.la1:hover .head {
+    bottom: 90%;
+    transition: all 0.3s ease;
+}
+
+.la1:hover .ka3 {
+    top: 85%;
+    transition: all 0.3s ease;
+    z-index: 5;
+}
+
+
+.colo {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top,
+            #C8FF00,
+            #C8FF00 0%,
+            transparent 100%);
+
+    opacity: 0.2;
+
+    z-index: -1;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.la1:hover .colo {
+    transform: scale(1.05);
+
+    z-index: 1;
+    opacity: 0.4;
+    transition: all 0.3s ease;
+        border: 5px solid #C8FF00 !important;
+}
+
+
+
+
+.layer .head-left {
+    background-color: #0000009f;
+}
+
+.layer .head-left {
+    padding: 8px;
+    margin-left: 10px;
+}
+
+.layer .head-left p,
+.layer .head-left i {
+    font-size: 10px;
+}
+
+.layer .ka3 h5{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.games {
+    margin: 0px 0;
+}
+
+.games .container .row .inner-child i {
+    background-color: #1E2939;
+}
+
+.games .container .row .inner-child {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.2s ease-in-out;
+}
+
+.games .container .row .inner-child::after,
+.games .container .row .inner-child::before {
+    content: "";
+    width: 0;
+    height: 0px;
+    position: absolute;
+    border-style: solid;
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.games .container .row .inner-child::before {
+    border-width: 0px 20px 20px 20px;
+    top: 12px;
+    left: 12px;
+    border-color: transparent transparent transparent #CBFE1C;
+}
+
+.games .container .row .inner-child::after {
+    border-width: 20px 20px 0px 20px;
+    bottom: 12px;
+    right: 12px;
+    border-color: transparent #CBFE1C transparent transparent;
+}
+
+.games .container .row .inner-child:hover {
+    border: 3px solid #CBFE1C;
+}
+
+.games .container .row .inner-child:hover i {
+    color: black !important;
+    background-color: #CBFE1C;
+}
+
+.games .container .row .inner-child:hover::before,
+.games .container .row .inner-child:hover::after {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.games p.contact::before,
+.games p.contact::after {
+    content: "";
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(to right, #0b0e13ca, var(--common-color));
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.slider-bg {
+
+    background-color: #0B0E13;
+    overflow: auto;
+}
+
+.bg2 {
+    background: radial-gradient(ellipse 50% 50% at center, #cafe1fcc 0%, transparent 100%);
+    margin-top: 20px;
+}
+
+.slider {
+    height: 170px;
+    margin: 0px 0;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.slide-track {
+    display: flex;
+    width: calc(110px * 18);
+    animation: scroll 15s linear infinite;
+}
+
+.reverse {
+    animation: scroll-reverse 15s linear infinite;
+}
+
+.slide-track img {
+    width: 110px;
+    height: 110px;
+    margin: 0 20px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes scroll-reverse {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.human {
+    background-color: #0B0E13;
+}
+
+
+.sora {
+    height: 350px;
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+
+}
+
+.sora .over {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0);
+    backdrop-filter: grayscale(100%);
+    transition: 0.8s ease;
+}
+
+
+.sora .content {
+    margin-bottom: 15px;
+    position: absolute;
+    bottom: 0;
+}
+
+.sora:hover .over {
+    transform: translateY(-100%);
+}
+
+.sora h2 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.sora p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+}
+
+
+.sora1 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-2.png);
+}
+
+.sora2 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-3.png);
+}
+
+.sora3 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-4.png);
+}
+
+.sora4 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-5.png);
+}
+
+.sora5 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-6.png)
+}
+
+.sora6 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-7.png);
+}
+
+.sora7 {
+    background-image: url(../images-20251114T120236Z-1-001/images/avatar-8.png);
+}
+
+
+
+
+
+
+.form {
+    background-color: #0E141F;
+}
+
+
+.cont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+
+
+.header .cont {
+    color: #C8FF00;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+
+
+.header .cont::before {
+    background: linear-gradient(to left,
+            #C8FF00,
+            rgba(200, 255, 0, 0));
+}
+
+.header .cont::after {
+    background: linear-gradient(to left,
+            rgba(200, 255, 0, 0),
+            #C8FF00);
+}
+
+.header .cont::before,
+.header .cont::after {
+    content: "";
+    height: 3px;
+    width: 90px;
+
+}
+
+.location {
+    padding: 25px;
+    padding-bottom: 50px;
+    background-color: #1E2939;
+    margin-bottom: 25px;
+}
+
+.gps {
+    border-radius: 50%;
+    padding: 17px;
+    margin-right: 15px;
+    background-color: #C8FF00;
+}
+
+
+.links a {
+
+    color: #C8FF00;
+
+
+}
+
+
+.dis,
+.insta,
+.x,
+.you {
+    background-color: #0B0E13;
+    border-radius: 50%;
+    padding: 15px;
+}
+
+.join {
+    background-color: #C8FF00;
+    background: linear-gradient(to right,
+            #C8FF00,
+            #38E26F);
+}
+
+.mess {
+    background-color: #1E2939;
+}
+
+.mess textarea,
+.form-control,
+.form-select {
+    background-color: #364153;
+
+}
+
+.form-control,
+.form-select {
+    margin-bottom: 20px;
+}
+
+
+
+
+input:focus,
+textarea:focus,
+select:focus {
+    background-color: #1E2939 !important;
+    box-shadow: none !important;
+    border-color: #C8FF00 !important;
+}
+
+.se {
+    background-color: #CBFE1C;
+    border-color: #CBFE1C;
+    margin-bottom: 25px;
+}
+
+.se:hover {
+    background-color: #CBFE1C !important;
+}
+
+
+.hary p {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.hary h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.da {
+    font-family: "Days One", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.form label {
+    font-family: "Chakra Petch", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+
+}
+
+.footer-container a:hover,
+.navbar a:hover {
+    color: #CBFE1C !important;
+}
+
+/* .form-control {
+    display: block;
+    width: 100%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: white;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: black;
+    background-clip: padding-box;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    transition: border-color .15s 
+ease-in-out, box-shadow .15s 
+ease-in-out;
+} */
+
+.form-control:focus {
+    color: white;
+    background-color: var(--bs-body-bg);
+    border-color: #86b7fe;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgba(13, 110, 253, .25);
+}
+
+
+.mess textarea,
+.form-control,
+.form-select {
+    background-color: #364153;
+    color: white;
+}
+
+.form-control::placeholder {
+    color: #8E949D;
+}
+
+
+.carousel-item {
+    position: static;
+}
